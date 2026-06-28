@@ -1,0 +1,69 @@
+{#
+/**
+ * @file
+ * RCNP Theory — page layout: sticky header, hero, content, footer.
+ */
+#}
+<div class="layout-container">
+
+  <header role="banner" class="rcnp-header">
+    <div class="rcnp-header__inner rcnp-wrap">
+      {{ page.header }}
+
+      {% if page.primary_menu %}
+        <nav role="navigation" aria-label="{{ 'Main navigation'|t }}">
+          {{ page.primary_menu }}
+        </nav>
+      {% endif %}
+
+      {% if page.secondary_menu %}
+        <div class="rcnp-langswitcher">
+          {{ page.secondary_menu }}
+        </div>
+      {% endif %}
+    </div>
+  </header>
+
+  {% if page.hero %}
+    <section class="rcnp-hero">
+      <div class="rcnp-hero__inner rcnp-wrap">
+        {{ page.hero }}
+      </div>
+    </section>
+  {% endif %}
+
+  {{ page.breadcrumb }}
+  {{ page.highlighted }}
+  {{ page.help }}
+
+  <main role="main">
+    <a id="main-content" tabindex="-1"></a>{# link is in html.html.twig #}
+
+    <div class="layout-content">
+      {{ page.content }}
+    </div>{# /.layout-content #}
+
+    {% if page.sidebar_first %}
+      <aside class="layout-sidebar-first" role="complementary">
+        {{ page.sidebar_first }}
+      </aside>
+    {% endif %}
+  </main>
+
+  {% if page.footer or page.footer_top %}
+    <footer role="contentinfo" class="rcnp-footer">
+      <div class="rcnp-wrap">
+        {% if page.footer_top %}
+          <div class="rcnp-footer__grid">
+            {{ page.footer_top }}
+          </div>
+        {% endif %}
+        {{ page.footer }}
+        <div class="rcnp-footer__bottom">
+          © RCNP Theory Group · Research Center for Nuclear Physics (RCNP), Osaka University
+        </div>
+      </div>
+    </footer>
+  {% endif %}
+
+</div>{# /.layout-container #}

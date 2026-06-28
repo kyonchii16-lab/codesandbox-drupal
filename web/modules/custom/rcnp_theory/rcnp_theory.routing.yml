@@ -1,0 +1,23 @@
+rcnp_theory.home:
+  path: '/home'
+  defaults:
+    _controller: '\Drupal\rcnp_theory\Controller\HomeController::page'
+    _title: ''
+  requirements:
+    _access: 'TRUE'
+
+rcnp_theory.news:
+  path: '/news'
+  defaults:
+    _controller: '\Drupal\rcnp_theory\Controller\NewsController::page'
+    _title: 'News'
+  requirements:
+    _access: 'TRUE'
+
+rcnp_theory.research:
+  path: '/research'
+  defaults:
+    _controller: '\Drupal\rcnp_theory\Controller\ResearchController::page'
+    _title: 'Research'
+  requirements:
+    _access: 'TRUE'

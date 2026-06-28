@@ -1,0 +1,39 @@
+name: 'RCNP Theory'
+type: theme
+'base theme': stable9
+version: 1.0.0
+libraries:
+  - rcnp/base
+  - rcnp/messages
+  - core/normalize
+  - rcnp/main
+regions:
+  header: 'Header'
+  primary_menu: 'Primary menu'
+  secondary_menu: 'Secondary menu'
+  hero: 'Hero'
+  highlighted: 'Highlighted'
+  help: 'Help'
+  breadcrumb: 'Breadcrumb'
+  content: 'Content'
+  sidebar_first: 'Sidebar first'
+  footer_top: 'Footer top'
+  footer: 'Footer'
+libraries-extend:
+  user/drupal.user:
+    - rcnp/user
+  core/drupal.dropbutton:
+    - rcnp/dropbutton
+  core/drupal.dialog:
+    - rcnp/dialog
+  file/drupal.file:
+    - rcnp/file
+  core/drupal.item-list:
+    - rcnp/item-list
+  core/drupal.progress:
+    - rcnp/progress
+  core/drupal.tablesort:
+    - rcnp/drupal.tablesort
+description: 'Custom theme for RCNP Theory Group'
+core_version_requirement: ^11
+generator: 'starterkit_theme:11.3.13'

@@ -1,0 +1,7 @@
+name: 'RCNP Theory'
+type: module
+description: 'Site-specific functionality for the RCNP Theory Group website (blocks, helpers).'
+package: 'RCNP'
+core_version_requirement: ^11
+dependencies:
+  - drupal:node

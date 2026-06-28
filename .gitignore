@@ -1,0 +1,18 @@
+# 環境変数（APIキー等の秘密情報）
+.env
+env
+
+# Drupal scaffold（setup.sh が drupal image から再生成するもの）
+# web/ 配下は無視するが、自作のカスタムモジュール/テーマだけは追跡する
+/web/*
+!/web/modules/
+/web/modules/*
+!/web/modules/custom/
+!/web/themes/
+/web/themes/*
+!/web/themes/rcnp/
+/composer.json
+/composer.lock
+
+# MySQL データ
+/mysql/data/
